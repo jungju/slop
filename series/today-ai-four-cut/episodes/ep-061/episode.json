@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "ep-061",
+  "number": 61,
+  "title": "61화: 노트북용 AI가 중간 층을 세 번 돈다",
+  "shortTitle": "노트북용 AI가 중간 층을 세 번 돈다",
+  "lead": "Thinking Machines Lab은 2026년 11월 20일 중간 12개 층을 토큰마다 세 번 반복하는 약 20GB 공개 가중치 모델 Inkling 2 Mini를 출시했다.",
+  "closingLine": "가중치는 공개됐고 지원되는 노트북에서 로컬 실행할 수 있지만 32GB 이상의 메모리 조건이 있으며, 성능·모니터링 주장은 작업별 독립 검증이 더 필요하다.",
+  "news": {
+    "headline": "Thinking Machines Lab, 노트북용 반복형 AI 모델 Inkling 2 Mini 공개",
+    "eventDate": "2026-11-20",
+    "researchDate": "2026-11-30",
+    "summary": "Thinking Machines Lab은 중간 12개 층을 토큰마다 세 번 반복하는 공개 가중치 모델 Inkling 2 Mini를 출시했습니다. 모델 카드는 26.4B 전체·3.4B 활성 매개변수, 약 20GB 체크포인트, Apple Silicon 32GB 이상 메모리 지원을 명시합니다. 반복 계산은 더 많은 내부 추론을 가능하게 하지만 지식을 더 저장하지는 않으며, 성능과 모니터링 결과는 출시사 평가와 초기 독립 측정의 범위를 넘어 일반화할 수 없습니다.",
+    "selectionNote": "2026년 11월 22일 KST에 최근 48시간 발표를 우선 검색해 선정했고, 게시 복구 실행인 11월 30일 KST에 최신 48시간 후보와 최근 7일 공식 후보, 기존 근거를 다시 확인했습니다. 공식 발표와 공식 모델 카드를 직접 읽고 The Next Web의 독립 보도에서 구조·메모리 조건·독립 벤치마크·출시사가 밝힌 약점을 대조했습니다. 11월 29~30일에는 채택할 만한 새 1차 발표가 확인되지 않았고, 최근 7일 후보인 OpenAI 단백질 설계 연구와 Google DeepMind 양자 알고리즘 연구는 이미 출처·대사·완성 포스터가 잠긴 복구 회차를 대체하지 않았습니다. 전날 Hy4 회차에서 후보로만 검토했으나 출처 지문은 사용하지 않았고, 이번 회차 원장에도 중복이 없습니다."
+  },
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "공식 발표",
+      "title": "Introducing Inkling 2 Mini",
+      "publisher": "Thinking Machines Lab",
+      "publishedAt": "2026-11-20",
+      "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
+      "note": "공개 가중치 출시, 반복형 구조, 약 20GB 메모리 크기, 자체 벤치마크와 모니터링 실험의 범위·한계를 설명합니다."
+    },
+    {
+      "kind": "primary",
+      "label": "공식 모델 카드",
+      "title": "Inkling 2 Mini",
+      "publisher": "Thinking Machines Lab on Hugging Face",
+      "publishedAt": "2026-11-20",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/blob/main/README.md",
+      "note": "Apache 2.0 공개 가중치, 26.4B 전체·3.4B 활성 매개변수, 중간 12개 층의 3회 반복, 약 20GB 체크포인트와 32GB 이상 메모리 권장을 명시합니다."
+    },
+    {
+      "kind": "confirmation",
+      "label": "독립 확인",
+      "title": "Thinking Machines releases Inkling 2 Mini, a looped AI model for laptops",
+      "publisher": "The Next Web",
+      "publishedAt": "2026-11-21",
+      "url": "https://thenextweb.com/news/inkling-2-mini-thinking-machines-looped-open-weights-laptop",
+      "note": "공개 상태와 구조·메모리 조건을 확인하고 Artificial Analysis의 초기 독립 측정, 출시사가 밝힌 채팅·복합 지시 약점과 모니터링 불확실성을 함께 정리합니다."
+    }
+  ],
+  "publishedAt": "2026-11-29T22:10:41.191Z",
+  "status": "published",
+  "pageCount": 1,
+  "presentation": {
+    "mode": "baked-lettered"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "file": "page-01.webp",
+      "width": 1024,
+      "height": 1536,
+      "caption": "누리: 노트북에서 AI가 직접 돈다고요? 픽: 네, 중간 층을 세 번 돌며 답을 다듬어요. 누리: 그럼 작아도 최고 성능인가요? 픽: 아니요, 메모리 조건과 실제 작업을 확인해야 해요.",
+      "alt": "61화: 노트북용 AI가 중간 층을 세 번 돈다 1페이지. 누리: 노트북에서 AI가 직접 돈다고요? 픽: 네, 중간 층을 세 번 돌며 답을 다듬어요. 누리: 그럼 작아도 최고 성능인가요? 픽: 아니요, 메모리 조건과 실제 작업을 확인해야 해요."
+    }
+  ],
+  "provenance": {
+    "story": {
+      "stage": "기획·대본",
+      "model": null,
+      "status": "not-recorded"
+    },
+    "image": {
+      "stage": "이미지 생성",
+      "model": "OpenAI Image Generation",
+      "tool": "built-in image_gen",
+      "version": null,
+      "status": "known-provider"
+    },
+    "lettering": {
+      "stage": "이미지 생성 내 레터링",
+      "model": "OpenAI Image Generation",
+      "tool": "built-in image_gen",
+      "status": "known-provider"
+    }
+  }
+}
