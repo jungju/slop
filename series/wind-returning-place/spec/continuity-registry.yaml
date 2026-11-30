@@ -2,6 +2,36 @@ version: 1
 factory_type: comic
 comic_id: wind-returning-place
 elements:
+  - id: prop.detachable-banner-support-straps.001
+    name: 비틀림을 푸는 푸른 배너 띠
+    category: prop
+    scope: episode
+    status: active
+    introduced_in: ep-059
+    fidelity: structural
+    current_version: 1
+    versions:
+      - version: 1
+        active_from: ep-059
+        active_until: ep-059
+        supersedes: null
+        immutable_features:
+          - one wide handmade cream fabric banner with an irregular wave-shaped lower edge and abstract stitched sea-wave patches without writing
+          - exactly five plain cream unprinted top-hem loops, separate from every stitched image patch
+          - exactly five separate wide muted-cobalt cotton hanging straps, each with one plain cream snap closure
+          - straps attach only through the five unprinted top-hem loops and hang from one plain horizontal wooden rod
+          - no fixed hooks, clips, cords, adhesive, labels, letters, numbers, logos, watermarks, captions, or decorative writing
+        mutable_features:
+          - strap spacing adjusted toward the heavier patch side
+          - one temporary single twist in the center strap corrected before actual use
+          - blank matching test cloth or real wave-patch banner
+          - low test rod or Jeju archive doorway rod
+        reference_asset_ids:
+          - prop-detachable-banner-support-straps-001-v1-text-lock
+        generation_policy:
+          canonical_source_only: true
+          previous_panel_as_reference: false
+          exact_method: text_locked
   - id: prop.repositionable-felt-edge-clips.001
     name: 뒤집어 확인하는 푸른 펠트 집게
     category: prop
