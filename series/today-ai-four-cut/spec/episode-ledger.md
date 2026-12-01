@@ -65,3 +65,4 @@
 | ep-059 | 2026-11-20 | Gemini 4에 중간 모델이 생겼다 | `https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/|2026-11-18` | 한 장 2×2 네 컷, 깊이·속도 사이의 새 모델 출시와 회사 벤치마크를 실제 업무로 재검증해야 하는 한계를 함께 설명 |
 | ep-060 | 2026-11-21 | Hy4 모델 가중치가 공개됐다 | `https://huggingface.co/tencent/Hy4|2026-11-20` | 한 장 2×2 네 컷, 세 종류의 공개 가중치와 대형 실행 장비·별도 사용 조건 확인 필요를 함께 설명 |
 | ep-061 | 2026-11-30 | 노트북용 AI가 중간 층을 세 번 돈다 | `https://thinkingmachines.ai/news/inkling-2-mini/|2026-11-20` | 한 장 2×2 네 컷, 반복형 공개 가중치의 노트북 실행 조건과 성능·모니터링의 독립 검증 필요를 함께 설명 |
+| ep-062 | 2026-12-02 | 다음 AI 훈련이 여섯 주 늦춰졌다 | `https://darioamodei.com/post/we-must-pace-the-frontier-part-2|2026-11-30` | 한 장 2×2 네 컷, 예방적 사전훈련 연기와 소규모 연구 지속·안전 효과 미검증 한계를 함께 설명 |
