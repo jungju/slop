@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "ep-062",
+  "number": 62,
+  "title": "62화: 다음 AI 훈련이 여섯 주 늦춰졌다",
+  "shortTitle": "다음 AI 훈련이 여섯 주 늦춰졌다",
+  "lead": "Anthropic CEO Dario Amodei는 2026년 11월 30일 다음 세대 모델의 사전훈련을 11월에서 2027년 1월로 최소 여섯 주 늦춰 보안과 정렬 작업에 시간을 더 쓰겠다고 밝혔다.",
+  "closingLine": "회사는 사고 때문에 멈춘 것이 아니라 예방적으로 사전훈련을 늦췄으며, 소규모 내부 연구는 계속한다. 지연의 안전 효과와 1월 이후 일정은 아직 확인되지 않았다.",
+  "news": {
+    "headline": "Anthropic, 다음 모델 사전훈련을 최소 여섯 주 연기",
+    "eventDate": "2026-11-30",
+    "researchDate": "2026-12-02",
+    "summary": "Anthropic CEO Dario Amodei는 다음 세대 모델의 사전훈련을 11월에서 2027년 1월로 최소 여섯 주 늦췄다고 밝혔습니다. 목적은 모델 가중치 보안과 정렬 품질을 높이는 것이며, 특정 사고에 대응한 조치는 아니라고 설명했습니다. 다만 소규모 내부 연구는 계속되고, 실제 안전 효과와 1월 이후 일정은 아직 검증되지 않았습니다.",
+    "selectionNote": "2026년 12월 2일 KST에 최근 48시간의 1차 발표를 다시 검색했습니다. Dario Amodei의 원문과 AP·TechCrunch의 독립 보도를 모두 다시 열어 최소 여섯 주 연기, 예방적 성격, 소규모 연구 지속, 14일 대기 실험과 외부 비판을 대조했습니다. 12월 1일 OpenAI·AWS 협력 발표도 검토했지만, 이미 출처·대사·완성 포스터가 잠긴 이 복구 초안은 더 구체적인 안전 조치와 독립 확인을 갖추고 있으며 원장에 같은 지문이 없어 유지했습니다."
+  },
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "CEO 원문",
+      "title": "We Must Pace the Frontier, Part 2",
+      "publisher": "Dario Amodei",
+      "publishedAt": "2026-11-30",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "note": "다음 모델 사전훈련의 최소 여섯 주 연기, 보안·정렬 목적, 예방적 성격, 14일 대기 실험과 소규모 연구 지속을 설명합니다."
+    },
+    {
+      "kind": "confirmation",
+      "label": "독립 확인",
+      "title": "Anthropic delays AI model over safety concerns",
+      "publisher": "AP News",
+      "publishedAt": "2026-11-30",
+      "url": "https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81",
+      "note": "최소 여섯 주 연기와 11월에서 1월로 바뀐 일정, 특정 사고 때문이 아니라는 설명을 확인합니다."
+    },
+    {
+      "kind": "confirmation",
+      "label": "독립 분석",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-11-30",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "note": "연기 중에도 소규모 내부 연구가 계속된다는 범위와 14일 대기 실험, 안전정책의 한계에 대한 외부 비판을 함께 전합니다."
+    }
+  ],
+  "publishedAt": "2026-12-01T23:39:37.070Z",
+  "status": "published",
+  "pageCount": 1,
+  "presentation": {
+    "mode": "baked-lettered"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "file": "page-01.webp",
+      "width": 1024,
+      "height": 1536,
+      "caption": "누리: AI 회사가 새 모델 훈련을 스스로 미뤘다고요? 픽: 네, 보안과 정렬을 보강하려 여섯 주 늦췄어요. 누리: 그럼 위험한 사고가 이미 난 건가요? 픽: 아니요, 예방 조치이며 작은 연구는 계속돼요.",
+      "alt": "62화: 다음 AI 훈련이 여섯 주 늦춰졌다 1페이지. 누리: AI 회사가 새 모델 훈련을 스스로 미뤘다고요? 픽: 네, 보안과 정렬을 보강하려 여섯 주 늦췄어요. 누리: 그럼 위험한 사고가 이미 난 건가요? 픽: 아니요, 예방 조치이며 작은 연구는 계속돼요."
+    }
+  ],
+  "provenance": {
+    "story": {
+      "stage": "기획·대본",
+      "model": null,
+      "status": "not-recorded"
+    },
+    "image": {
+      "stage": "이미지 생성",
+      "model": "OpenAI Image Generation",
+      "tool": "built-in image_gen",
+      "version": null,
+      "status": "known-provider"
+    },
+    "lettering": {
+      "stage": "이미지 생성 내 레터링",
+      "model": "OpenAI Image Generation",
+      "tool": "built-in image_gen",
+      "status": "known-provider"
+    }
+  }
+}
