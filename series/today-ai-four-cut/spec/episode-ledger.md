@@ -66,3 +66,4 @@
 | ep-060 | 2026-11-21 | Hy4 모델 가중치가 공개됐다 | `https://huggingface.co/tencent/Hy4|2026-11-20` | 한 장 2×2 네 컷, 세 종류의 공개 가중치와 대형 실행 장비·별도 사용 조건 확인 필요를 함께 설명 |
 | ep-061 | 2026-11-30 | 노트북용 AI가 중간 층을 세 번 돈다 | `https://thinkingmachines.ai/news/inkling-2-mini/|2026-11-20` | 한 장 2×2 네 컷, 반복형 공개 가중치의 노트북 실행 조건과 성능·모니터링의 독립 검증 필요를 함께 설명 |
 | ep-062 | 2026-12-02 | 다음 AI 훈련이 여섯 주 늦춰졌다 | `https://darioamodei.com/post/we-must-pace-the-frontier-part-2|2026-11-30` | 한 장 2×2 네 컷, 예방적 사전훈련 연기와 소규모 연구 지속·안전 효과 미검증 한계를 함께 설명 |
+| ep-063 | 2026-12-03 | AI가 양자내성 암호의 약점을 찾았다 | `https://github.com/anthropics/formal-math/tree/main/lattices|2026-11-30` | 한 장 2×2 네 컷, AI가 찾은 이론적 양자 공격법과 현재 NIST 표준에는 실용적이지 않은 계산량 한계를 함께 설명 |
