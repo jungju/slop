@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "ep-064",
+  "number": 64,
+  "title": "64화: AI 열 원칙에 사람 통제권을 넣었다",
+  "shortTitle": "AI 열 원칙에 사람 통제권을 넣었다",
+  "lead": "Ditchley Foundation이 주요 AI 기업·정부·학계 참여자들과 만든 덤프리스 하우스 AI 원칙 열 가지를 공개했다.",
+  "closingLine": "원칙은 사람 통제, 안전·정직·투명성, 책임을 강조하지만 규제 체계가 아닌 자율적 틀이어서 실제 이행과 검증은 남아 있다.",
+  "news": {
+    "headline": "주요 AI 기업 참여자들, 사람 통제 중심의 AI 열 원칙 공개",
+    "eventDate": "2026-12-04",
+    "researchDate": "2026-12-07",
+    "summary": "Ditchley Foundation은 Google DeepMind, Nvidia, OpenAI, Anthropic, Microsoft, Amazon 등의 참여자들과 논의해 만든 덤프리스 하우스 AI 원칙 열 가지를 공개했습니다. 사람의 통제, 안전·정직·투명성, 책임을 강조하지만 법이나 규제 체계는 아닙니다.",
+    "selectionNote": "2026년 12월 7일 KST에 최근 48시간의 AI 발표와 보도를 다시 검색했습니다. 12월 4일 Ditchley Foundation의 공식 발표와 같은 날 Associated Press의 독립 보도를 모두 다시 열어 확인했습니다. 더 최근의 OpenAI·Anthropic 암호 발표는 직전 회차와 주제가 직접 겹쳐 제외했고, 이 소식은 최근 7일 범위에서 공동 원칙과 비구속적 한계를 함께 설명할 수 있어 유지했습니다."
+  },
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "공식 발표",
+      "title": "Ditchley launches the Dumfries House Principles on AI",
+      "publisher": "The Ditchley Foundation",
+      "publishedAt": "2026-12-04",
+      "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
+      "note": "사람 중심의 AI 열 원칙과 참여 범위를 공개하고, 이 원칙이 규제 체계를 처방하는 문서는 아니라고 설명합니다."
+    },
+    {
+      "kind": "confirmation",
+      "label": "독립 보도",
+      "title": "King Charles III and tech leaders unveil principles to head off ‘existential risks’ of AI",
+      "publisher": "Associated Press via ABC News",
+      "publishedAt": "2026-12-04",
+      "url": "https://abcnews.com/International/wireStory/king-charles-iii-tech-leaders-unveil-principles-head-138661349",
+      "note": "ABC News에 게재된 AP 보도가 열 원칙의 공개, 주요 AI 기업 참여, 사람 통제와 안전·정직·투명성 요구를 독립적으로 확인합니다."
+    }
+  ],
+  "publishedAt": "2026-12-06T21:02:40.064Z",
+  "status": "published",
+  "pageCount": 1,
+  "presentation": {
+    "mode": "baked-lettered"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "file": "page-01.webp",
+      "width": 1024,
+      "height": 1536,
+      "caption": "누리: AI 회사들이 새 원칙에 뜻을 모았다고요? 픽: 네, 사람 통제와 투명성 등 열 가지를 담았어요. 누리: 그럼 바로 지켜야 하는 법이 된 건가요? 픽: 아니요, 자율 원칙이라 실행과 검증은 이제부터예요.",
+      "alt": "64화: AI 열 원칙에 사람 통제권을 넣었다 1페이지. 누리: AI 회사들이 새 원칙에 뜻을 모았다고요? 픽: 네, 사람 통제와 투명성 등 열 가지를 담았어요. 누리: 그럼 바로 지켜야 하는 법이 된 건가요? 픽: 아니요, 자율 원칙이라 실행과 검증은 이제부터예요."
+    }
+  ],
+  "provenance": {
+    "story": {
+      "stage": "기획·대본",
+      "model": null,
+      "status": "not-recorded"
+    },
+    "image": {
+      "stage": "이미지 생성",
+      "model": "OpenAI Image Generation",
+      "tool": "built-in image_gen",
+      "version": null,
+      "status": "known-provider"
+    },
+    "lettering": {
+      "stage": "이미지 생성 내 레터링",
+      "model": "OpenAI Image Generation",
+      "tool": "built-in image_gen",
+      "status": "known-provider"
+    }
+  }
+}
