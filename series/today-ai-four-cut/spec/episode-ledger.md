@@ -67,3 +67,9 @@
 | ep-061 | 2026-11-30 | 노트북용 AI가 중간 층을 세 번 돈다 | `https://thinkingmachines.ai/news/inkling-2-mini/|2026-11-20` | 한 장 2×2 네 컷, 반복형 공개 가중치의 노트북 실행 조건과 성능·모니터링의 독립 검증 필요를 함께 설명 |
 | ep-062 | 2026-12-02 | 다음 AI 훈련이 여섯 주 늦춰졌다 | `https://darioamodei.com/post/we-must-pace-the-frontier-part-2|2026-11-30` | 한 장 2×2 네 컷, 예방적 사전훈련 연기와 소규모 연구 지속·안전 효과 미검증 한계를 함께 설명 |
 | ep-063 | 2026-12-03 | AI가 양자내성 암호의 약점을 찾았다 | `https://github.com/anthropics/formal-math/tree/main/lattices|2026-11-30` | 한 장 2×2 네 컷, AI가 찾은 이론적 양자 공격법과 현재 NIST 표준에는 실용적이지 않은 계산량 한계를 함께 설명 |
+| ep-064 | 2026-12-07 | AI 열 원칙에 사람 통제권을 넣었다 | `https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai|2026-12-04` | 한 장 2×2 네 컷, 사람 통제·투명성 등 열 가지 공동 원칙과 법·규제가 아닌 자율 원칙이라는 한계를 함께 설명 |
+
+## 보류 기록
+
+- 2026-12-05 — `ep-064` 초안은 `https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai|2026-12-04`를 고유 출처 지문으로 잠그고 공식 발표와 AP 독립 보도, 공개 뉴스 메타데이터, 네 줄 대사와 스토리보드까지 작성했다. 포스터 생성 전 초안 상태에서 `npm run series -- verify today-ai-four-cut ep-064`를 실행해 `ep-064 페이지 메타데이터가 1개가 아닙니다.`가 발생했다. 엄격한 중단 규칙에 따라 이미지 생성·최종화·게시를 진행하지 않았다. 다음 실행은 이 정확한 초안을 재개하고, 완성 포스터 생성 및 shared harness finalization 후에만 회차 검증을 실행한다.
+- 2026-12-06 — `ep-064`의 두 출처를 실시간으로 다시 열고 48시간 범위와 고유 지문을 재확인했다. built-in image generation으로 한 장짜리 완성 포스터를 생성한 뒤, 첫 결과의 누리 의상 연속성 문제만 이미지 편집으로 교정했다. 승인본은 정확한 제목·숫자 1–4·대사 네 줄·하단 문구, 패널 4개, 말풍선과 꼬리 각 4개, 누리·픽 고정 외형을 모두 통과했고 shared harness 최종화 및 회차 검증도 통과했다. 그러나 전체 `npm run check`가 lint 단계에서 격리 작업트리의 `node_modules` 부재로 `'eslint' is not recognized as an internal or external command, operable program or batch file.`를 반환했다. 엄격한 중단 규칙에 따라 상태를 다시 초안으로 돌렸고 브라우저·Git·게시 단계는 진행하지 않았다. 다음 실행은 이 정확한 포스터와 WebP를 재사용하고 의존성을 설치한 뒤 전체 검증부터 재개한다.
