@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "ep-065",
+  "number": 65,
+  "title": "65화: AI 과학자가 실제 연구 시험을 봤다",
+  "shortTitle": "AI 과학자가 실제 연구 시험을 봤다",
+  "lead": "Scale Labs가 실제 연구실 원자료와 도구를 쓰는 과학 에이전트 평가 AI4Sci-Bench를 공개했다.",
+  "closingLine": "백 가지 과제에서 최고 통과율은 24.3%였고 서른한 과제는 어떤 평가 설정도 통과하지 못해, 실제 과학 판단에는 사람 검증이 여전히 필요하다.",
+  "news": {
+    "headline": "실제 연구 원자료를 푸는 AI4Sci-Bench 공개",
+    "eventDate": "2026-12-07",
+    "researchDate": "2026-12-08",
+    "summary": "Scale Labs는 여러 대학·연구기관 연구진과 함께 실제 연구실의 원자료, 전문 도구, 봉인된 정답 검증을 사용하는 백 가지 과학 과제 평가를 공개했습니다. 공개 결과에서 최고 통과율은 24.3%였고 서른한 과제는 어떤 평가 설정도 통과하지 못했습니다.",
+    "selectionNote": "2026년 12월 8일 KST에 최근 48시간의 AI 발표와 보도를 검색하고, 12월 7일 공식 소개·논문 페이지와 독립 벤치마크 추적 페이지를 모두 열어 확인했습니다. 실제 연구 전 과정을 평가하는 새 공개 벤치마크이고 직전 회차들과 출처 지문과 핵심 주제가 겹치지 않아 선정했습니다."
+  },
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "공식 발표",
+      "title": "AI4Sci-Bench: Measuring Whether AI Agents Can Do Real Lab Science",
+      "publisher": "Scale Labs",
+      "publishedAt": "2026-12-07",
+      "url": "https://labs.scale.com/blog/ai4sci",
+      "note": "백 가지 실제 과학 과제의 설계, 봉인된 검증 방식, 모델별 통과 결과와 한계를 설명합니다."
+    },
+    {
+      "kind": "primary",
+      "label": "연구 개요",
+      "title": "AI4Sci-Bench: End-To-End Science Tasks for AI Agents",
+      "publisher": "Scale Labs",
+      "publishedAt": "2026-12-07",
+      "url": "https://labs.scale.com/papers/ai4sci",
+      "note": "원자료에서 결론까지 수행하는 백 가지 과제와 최고 24.3% 통과율, 서른한 미통과 과제를 요약합니다."
+    },
+    {
+      "kind": "confirmation",
+      "label": "독립 추적",
+      "title": "AI4Sci-Bench leaderboard",
+      "publisher": "benchgap",
+      "publishedAt": "2026-12-07",
+      "url": "https://benchgap.net/b/scale-ai4sci/current",
+      "note": "평가 방식과 공개 측정값을 별도 페이지에서 추적하며 최고 측정 통과율 24.3%를 확인합니다."
+    }
+  ],
+  "publishedAt": "2026-12-07T22:03:49.870Z",
+  "status": "published",
+  "pageCount": 1,
+  "presentation": {
+    "mode": "baked-lettered"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "file": "page-01.webp",
+      "width": 1024,
+      "height": 1536,
+      "caption": "누리: AI가 실제 과학 연구도 혼자 할 수 있나요? 픽: 새 시험은 원자료로 백 가지 과제를 풀게 했어요. 누리: 가장 잘한 모델은 얼마나 통과했나요? 픽: 24.3%였고, 서른한 과제는 아무도 못 풀었어요.",
+      "alt": "65화: AI 과학자가 실제 연구 시험을 봤다 1페이지. 누리: AI가 실제 과학 연구도 혼자 할 수 있나요? 픽: 새 시험은 원자료로 백 가지 과제를 풀게 했어요. 누리: 가장 잘한 모델은 얼마나 통과했나요? 픽: 24.3%였고, 서른한 과제는 아무도 못 풀었어요."
+    }
+  ],
+  "provenance": {
+    "story": {
+      "stage": "기획·대본",
+      "model": null,
+      "status": "not-recorded"
+    },
+    "image": {
+      "stage": "이미지 생성",
+      "model": "OpenAI Image Generation",
+      "tool": "built-in image_gen",
+      "version": null,
+      "status": "known-provider"
+    },
+    "lettering": {
+      "stage": "이미지 생성 내 레터링",
+      "model": "OpenAI Image Generation",
+      "tool": "built-in image_gen",
+      "status": "known-provider"
+    }
+  }
+}

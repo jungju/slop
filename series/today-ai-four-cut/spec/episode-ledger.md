@@ -68,6 +68,7 @@
 | ep-062 | 2026-12-02 | 다음 AI 훈련이 여섯 주 늦춰졌다 | `https://darioamodei.com/post/we-must-pace-the-frontier-part-2|2026-11-30` | 한 장 2×2 네 컷, 예방적 사전훈련 연기와 소규모 연구 지속·안전 효과 미검증 한계를 함께 설명 |
 | ep-063 | 2026-12-03 | AI가 양자내성 암호의 약점을 찾았다 | `https://github.com/anthropics/formal-math/tree/main/lattices|2026-11-30` | 한 장 2×2 네 컷, AI가 찾은 이론적 양자 공격법과 현재 NIST 표준에는 실용적이지 않은 계산량 한계를 함께 설명 |
 | ep-064 | 2026-12-07 | AI 열 원칙에 사람 통제권을 넣었다 | `https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai|2026-12-04` | 한 장 2×2 네 컷, 사람 통제·투명성 등 열 가지 공동 원칙과 법·규제가 아닌 자율 원칙이라는 한계를 함께 설명 |
+| ep-065 | 2026-12-08 | AI 과학자가 실제 연구 시험을 봤다 | `https://labs.scale.com/blog/ai4sci|2026-12-07` | 한 장 2×2 네 컷, 실제 연구 원자료 백 가지 과제와 최고 통과율 24.3%·서른한 미통과 과제를 통해 사람 검증의 필요를 함께 설명 |
 
 ## 보류 기록
 
