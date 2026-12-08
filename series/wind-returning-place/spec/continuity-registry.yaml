@@ -2,6 +2,35 @@ version: 1
 factory_type: comic
 comic_id: wind-returning-place
 elements:
+  - id: prop.repositionable-cork-support-pads.001
+    name: 무게를 나누는 푸른 타원 받침
+    category: prop
+    scope: episode
+    status: active
+    introduced_in: ep-060
+    fidelity: structural
+    current_version: 1
+    versions:
+      - version: 1
+        active_from: ep-060
+        active_until: ep-060
+        supersedes: null
+        immutable_features:
+          - one cream stoneware relief plaque with an irregular hand-cut outline, abstract raised tide lines, and a visibly thicker heavier lower-left area
+          - exactly three separate low muted-cobalt oval support pads
+          - one plain cream cork contact face on each support pad
+          - pads remain independent and can be repositioned or rotated beneath flat underside areas
+          - no fourth pad, fixed base, adhesive, labels, letters, numbers, logos, watermarks, captions, or decorative writing
+        mutable_features:
+          - equal or redistributed spacing beneath a plain matching test plaque or the real relief plaque
+          - one oval pad rotated to fit beside a sloped underside ridge
+          - Jeju archive worktable or low rotating photo table
+        reference_asset_ids:
+          - prop-repositionable-cork-support-pads-001-v1-text-lock
+        generation_policy:
+          canonical_source_only: true
+          previous_panel_as_reference: false
+          exact_method: text_locked
   - id: prop.detachable-banner-support-straps.001
     name: 비틀림을 푸는 푸른 배너 띠
     category: prop
