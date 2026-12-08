@@ -1,0 +1,102 @@
+version: 1
+episode: ep-060
+continuity_bindings:
+  characters:
+    - character.doyun.001@v1
+    - character.yunseo.001@v1
+    - character.soondeok.001@v1
+  props:
+    - prop.repositionable-cork-support-pads.001@v1
+generation:
+  model: OpenAI Image Generation
+  tool: built-in image_gen
+  text_policy: text-free
+  reference_policy: canonical textual character and prop locks only; no preceding-panel identity chaining
+  acceptance_notes:
+    - "Generate and accept exactly 20 unique text-free pages."
+    - "The ceramic relief contains only abstract raised tide lines, never letters, numbers, logos, labels, or symbols resembling writing."
+    - "Use exactly three separate low muted-cobalt oval support pads, each with one cream cork contact face; never add a fourth pad."
+    - "No accepted page may be used as the next page's identity or scene baseline."
+    - "Rejected page 3 and 4 candidates for tied-hair or apron Yunseo, adult identity drift, scenic imagery on the ceramic, a fourth pad, and a drawn sound-effect mark; generated replacements from the canonical text locks."
+    - "Rejected page 7, 10, 11, 12, and 13 candidates for Soondeok outerwear drift, four-pad count drift, youthful or wrong-wardrobe Doyun, incorrect pad placement, and identity drift; generated replacements without using rejected panels as references."
+pages:
+  - panel: 1
+    beat: "윤서가 도자 부조판을 놓는다"
+    caption: "윤서는 불규칙한 물결 도자 부조판을 작업대에 놓았다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. In a Jeju community archive workroom, elementary-school-age Korean girl Kang Yunseo with clear child proportions, short straight jaw-length black bob and soft blunt bangs, muted sea-blue hooded rain jacket over a cream sweatshirt, charcoal pants and dark rubber boots, carefully places one cream stoneware relief plaque on a plain low worktable. The plaque has an irregular hand-cut outline and abstract raised tide lines only, with a visibly thicker lower-left area. Single scene, no live action, photorealism, signs, letters, numbers, logo, watermark, caption, speech bubble, empty bubble, or panel grid."
+  - panel: 2
+    beat: "앞면과 옆면을 촬영할 목표"
+    caption: "흔들리지 않게 받쳐 앞면과 옆면을 모두 찍고 싶었다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. Child Yunseo studies the irregular cream ceramic relief plaque beside a simple camera on a low rotating photo table, gesturing from the raised abstract tide front toward both side edges to show that every surface must be photographed without wobble. No text, logo, watermark, bubble, montage, live action, or photorealism."
+  - panel: 3
+    beat: "도윤이 세 받침을 같은 간격으로 놓는다"
+    caption: "도윤은 푸른 받침 세 개를 같은 간격으로 놓았다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. Slim Korean man Han Doyun age 26 with slightly long wavy black hair, gray hoodie under a dark long coat, arranges exactly three separate low muted-cobalt oval support pads in an evenly spaced triangle on the worktable; each pad has one cream cork contact face. Yunseo watches. No fourth pad, writing, logo, watermark, caption, bubble, live action, or photorealism."
+  - panel: 4
+    beat: "무거운 왼쪽 때문에 오른쪽 끝이 친다"
+    caption: "무거운 왼쪽이 가라앉자 얇은 오른쪽 끝이 작업대를 쳤다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. Clear evidence view: the irregular ceramic relief plaque rests on exactly three evenly spaced cobalt oval pads, its thick lower-left side sinks while the thin far-right tip lifts and taps the table; Yunseo holds her hands clear and Doyun pauses. No text, logo, watermark, bubbles, montage, live action, or photorealism."
+  - panel: 5
+    beat: "오른쪽 끝 아래 점토 먼지 자국"
+    caption: "판을 들자 오른쪽 끝 아래에 점토 먼지 자국이 남았다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. Yunseo and Doyun lift the ceramic plaque slightly above the worktable, revealing one small brown clay-dust contact mark directly beneath the thin right tip while exactly three cobalt pads remain on the table. No crack, text, logo, watermark, caption, bubble, montage, live action, or photorealism."
+  - panel: 6
+    beat: "순덕이 같은 시험판을 권한다"
+    caption: "순덕은 같은 무게와 외곽의 시험판부터 받치라고 했다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. Elderly Jeju Korean woman Soondeok with short gray-white hair, wind-weathered face and sea-colored work outerwear presents one plain unmarked cream clay test plaque matching the real relief plaque's irregular outline, thickness distribution, and weight; the real relief rests safely aside. Yunseo and Doyun listen. No writing, logo, watermark, bubble, montage, live action, or photorealism."
+  - panel: 7
+    beat: "시험판의 무게 분포를 확인한다"
+    caption: "윤서는 시험판도 왼쪽 아래가 더 무거운지 확인했다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. Child Yunseo holds the plain irregular test plaque with both small hands at its sides, clearly feeling its thicker heavier lower-left area while Soondeok steadies the nearby table; the actual tide-relief plaque remains visible but untouched in the background. No text, logo, watermark, captions, bubbles, or photorealism."
+  - panel: 8
+    beat: "세 타원형 푸른 받침을 고른다"
+    caption: "코르크 면이 붙은 타원형 푸른 받침 세 개를 골랐다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. On the worktable, child Yunseo selects exactly three separate low muted-cobalt oval support pads, each with one plain cream cork contact face, beside the plain test plaque. No fourth pad, label, lettering, logo, watermark, caption, bubble, montage, live action, or photorealism."
+  - panel: 9
+    beat: "같은 간격에서는 오른쪽 끝이 뜬다"
+    caption: "같은 간격의 받침에서는 시험판 오른쪽 끝이 떠올랐다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. The plain irregular test plaque rests on exactly three equally spaced cobalt oval cork-faced pads; its thick lower-left side sits low and its thin right tip is visibly raised above the table. Yunseo crouches at child height to inspect the gap. No text, logo, watermark, bubble, split panel, live action, or photorealism."
+  - panel: 10
+    beat: "윤서가 한 받침만 미는 손을 멈춘다"
+    caption: "윤서는 받침 하나만 안으로 미는 도윤의 손을 멈췄다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. Doyun reaches to slide only the center one of exactly three cobalt oval pads inward beneath the test plaque, but child Yunseo raises a calm stop hand and points toward the pair of pads on the heavy left side. No text, logo, watermark, caption, bubble, montage, live action, or photorealism."
+  - panel: 11
+    beat: "왼쪽 두 받침을 함께 옮긴다"
+    caption: "왼쪽 두 받침을 함께 옮기고 오른쪽 받침은 끝에 남겼다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. Yunseo repositions the two left cobalt oval pads together toward the thick heavy lower-left area while leaving the third pad close beneath the thin far-right tip; exactly three pads support the plain test plaque. Doyun observes without taking over. No text, logo, watermark, bubble, montage, live action, or photorealism."
+  - panel: 12
+    beat: "흔들림은 멎지만 마찰음이 난다"
+    caption: "네 바깥점을 누르자 흔들림은 멎었지만 마찰음이 났다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. Child Yunseo alternately presses the four outer points of the plain irregular test plaque with one fingertip; it stays level on exactly three cobalt pads, but a subtle small dry scrape motion at the upper-left underside makes her pause and look beneath. No sound-effect text, logo, watermark, bubble, montage, live action, or photorealism."
+  - panel: 13
+    beat: "밑면 능선에 걸린 받침을 찾는다"
+    caption: "판을 뒤집자 받침 하나가 경사진 밑면 능선에 걸려 있었다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. Yunseo safely turns the plain test plaque underside-up on a folded cream cloth; she points to a sloped clay ridge where one cream cork face had been only half seated, with that one cobalt oval pad placed beside the exact contact area. The other two pads remain visible separately. No writing, logo, watermark, caption, bubble, montage, live action, or photorealism."
+  - panel: 14
+    beat: "타원형 받침을 능선과 나란히 돌린다"
+    caption: "윤서는 타원형 받침을 돌려 평평한 면 안에 맞췄다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. Close clear hand action: Yunseo rotates the affected low cobalt oval support pad so its long axis and entire cream cork face fit inside a flat underside area beside the sloped ridge of the plain test plaque; no part overlaps the ridge. Exactly two other pads wait nearby. No text, logo, watermark, caption, bubble, montage, live action, or photorealism."
+  - panel: 15
+    beat: "세 접촉면이 움직이지 않는다"
+    caption: "다시 누르자 세 코르크 면은 움직이지도 소리 내지도 않았다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. The plain test plaque is upright again on exactly three redistributed cobalt oval cork-faced pads; Yunseo presses its outer points and all three cream cork faces stay fully seated, still, and quiet. Doyun watches the stable edges. No sound-effect text, logo, watermark, bubbles, montage, live action, or photorealism."
+  - panel: 16
+    beat: "회전판 한 바퀴 시험"
+    caption: "회전판을 한 바퀴 돌려도 얇은 끝과 외곽은 제자리를 지켰다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. Yunseo slowly turns a low plain circular photo turntable carrying the plain irregular test plaque on exactly three cobalt oval pads; the thin right tip, thick lower-left area, and full irregular outline remain level and stable through the motion. No arrows, text, logo, watermark, caption, bubble, montage, live action, or photorealism."
+  - panel: 17
+    beat: "촬영대에 확인한 배치를 옮긴다"
+    caption: "윤서는 확인한 간격과 방향대로 촬영대에 받침을 놓았다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. On the clean low rotating photo table, child Yunseo places exactly three cobalt oval cork-faced pads in the tested unequal spacing and orientation: two closer on the heavy-left zone and one near the thin-right tip. The real tide-relief plaque waits safely beside her. No marks, writing, logo, watermark, bubble, montage, live action, or photorealism."
+  - panel: 18
+    beat: "실제 부조판을 함께 내린다"
+    caption: "도윤은 윤서가 정한 자리에 실제 부조판을 함께 내렸다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. Doyun and child Yunseo carefully lower the real irregular cream stoneware tide-relief plaque together onto exactly three cobalt oval pads arranged by Yunseo on the rotating photo table; Yunseo directs the heavy lower-left alignment. No text, logo, watermark, caption, bubble, split panel, live action, or photorealism."
+  - panel: 19
+    beat: "앞면과 양옆을 안정적으로 촬영한다"
+    caption: "앞면과 양옆을 찍는 동안 물결과 외곽은 모두 보였다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. The real ceramic tide-relief plaque sits level and stable on exactly three low cobalt pads while the photo turntable is gently rotated; Doyun photographs it from a modest side angle and child Yunseo checks that the raised abstract tide lines and entire irregular outline remain visible. No writing, signs, logo, watermark, caption, bubble, montage, live action, or photorealism."
+  - panel: 20
+    beat: "눌린 자국 없이 무게를 나눈다"
+    caption: "밑면에는 눌린 자국이 없었고, 세 받침은 무게를 나눠 받쳤다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. Quiet final three-quarter view after photography: Yunseo slightly lifts one edge of the real irregular ceramic relief plaque to inspect a clean unmarked underside while exactly three muted-cobalt oval pads with cream cork faces remain in their redistributed positions, two carrying the heavy left side and one supporting the thin right tip. No text, logo, watermark, caption, bubble, montage, live action, or photorealism."
