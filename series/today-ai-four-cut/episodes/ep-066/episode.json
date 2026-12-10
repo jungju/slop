@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "ep-066",
+  "number": 66,
+  "title": "66화: Claude에 암호 해독 금지선이 생겼다",
+  "shortTitle": "Claude에 암호 해독 금지선이 생겼다",
+  "lead": "Anthropic이 Claude로 널리 쓰이는 암호를 깨는 새 방법을 개발하는 행위를 금지하는 사용 정책을 12월 8일 발효했다.",
+  "closingLine": "정책은 실사용 암호 공격법 개발을 막지만, 공개 연구의 학습·설명과 새 암호 설계까지 전부 금지하지는 않는다.",
+  "news": {
+    "headline": "Anthropic, Claude의 실사용 암호 공격법 개발 금지",
+    "eventDate": "2026-12-08",
+    "researchDate": "2026-12-10",
+    "summary": "Anthropic은 12월 8일 발효한 사용 정책에 널리 배포된 암호를 깨는 새 방법이나 그 기반 수학 문제의 새 해결법을 Claude로 개발하지 못하도록 하는 조항을 추가했습니다. 다만 공개 연구를 배우거나 설명하는 일, 암호를 사용·구현하는 일, 새 암호 체계를 설계하는 일은 금지 대상에서 제외했습니다.",
+    "selectionNote": "2026년 12월 10일 KST에 최근 48시간의 AI 발표와 보도를 다시 검색하고, 12월 8일 발효된 Anthropic 정책 원문과 CBS News·TechCrunch의 독립 보도를 모두 열어 확인했습니다. 더 최신 후보는 1차 출처가 부족하거나 기존 회차와 겹쳐 제외했고, ep-063의 연구 결과와 달리 실제 서비스 이용 경계를 바꾼 정책 사건이라 유지했습니다."
+  },
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "공식 정책",
+      "title": "Usage Policy",
+      "publisher": "Anthropic",
+      "publishedAt": "2026-12-08",
+      "url": "https://www.anthropic.com/legal/aup",
+      "note": "널리 쓰이는 암호를 깨는 새 방법과 기반 수학 공격법 개발을 금지하고, 학습·설명·구현·새 암호 설계는 허용한다고 명시합니다."
+    },
+    {
+      "kind": "confirmation",
+      "label": "독립 보도",
+      "title": "Anthropic bars Claude from being used to crack encryption",
+      "publisher": "CBS News",
+      "publishedAt": "2026-12-08",
+      "url": "https://www.cbsnews.com/news/anthropic-claude-encryption-cryptography-ban/",
+      "note": "12월 8일 정책 발효와 널리 쓰이는 암호 및 기반 수학 문제를 겨냥한 새 공격법 개발 금지를 독립적으로 확인합니다."
+    },
+    {
+      "kind": "confirmation",
+      "label": "독립 보도",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-12-08",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "note": "금지 조항이 모든 사용자와 Cyber Verification Program에도 적용되며 합법적인 암호 작업 전체를 막는 정책은 아니라고 보도합니다."
+    }
+  ],
+  "publishedAt": "2026-12-10T13:03:42.539Z",
+  "status": "published",
+  "pageCount": 1,
+  "presentation": {
+    "mode": "baked-lettered"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "file": "page-01.webp",
+      "width": 1024,
+      "height": 1536,
+      "caption": "누리: Claude로 암호를 깨는 연구도 이제 금지됐나요? 픽: 널리 쓰는 암호를 깨는 새 방법 개발은 막았어요. 누리: 그럼 암호 연구가 전부 금지된 건가요? 픽: 아니요, 학습·설명·새 암호 설계는 허용돼요.",
+      "alt": "66화: Claude에 암호 해독 금지선이 생겼다 1페이지. 누리: Claude로 암호를 깨는 연구도 이제 금지됐나요? 픽: 널리 쓰는 암호를 깨는 새 방법 개발은 막았어요. 누리: 그럼 암호 연구가 전부 금지된 건가요? 픽: 아니요, 학습·설명·새 암호 설계는 허용돼요."
+    }
+  ],
+  "provenance": {
+    "story": {
+      "stage": "기획·대본",
+      "model": null,
+      "status": "not-recorded"
+    },
+    "image": {
+      "stage": "이미지 생성",
+      "model": "OpenAI Image Generation",
+      "tool": "built-in image_gen",
+      "version": null,
+      "status": "known-provider"
+    },
+    "lettering": {
+      "stage": "이미지 생성 내 레터링",
+      "model": "OpenAI Image Generation",
+      "tool": "built-in image_gen",
+      "status": "known-provider"
+    }
+  }
+}

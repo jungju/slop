@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "kicker": "AI 뉴스 네 컷",
+  "title": "Claude에 암호 해독 금지선이 생겼다",
+  "footer": "실사용 암호 공격은 금지, 교육과 새 암호 설계는 허용돼요.",
+  "panels": [
+    { "number": 1, "speaker": "누리", "text": "Claude로 암호를 깨는 연구도 이제 금지됐나요?" },
+    { "number": 2, "speaker": "픽", "text": "널리 쓰는 암호를 깨는 새 방법 개발은 막았어요." },
+    { "number": 3, "speaker": "누리", "text": "그럼 암호 연구가 전부 금지된 건가요?" },
+    { "number": 4, "speaker": "픽", "text": "아니요, 학습·설명·새 암호 설계는 허용돼요." }
+  ]
+}
