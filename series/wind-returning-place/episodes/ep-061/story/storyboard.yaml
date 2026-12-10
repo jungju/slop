@@ -1,0 +1,100 @@
+version: 1
+episode: ep-061
+continuity_bindings:
+  characters:
+    - character.doyun.001@v1
+    - character.yunseo.001@v1
+    - character.soondeok.001@v1
+  props:
+    - prop.adjustable-table-foot-cups.001@v1
+generation:
+  model: OpenAI Image Generation
+  tool: built-in image_gen
+  text_policy: text-free
+  reference_policy: canonical textual character and prop locks only; no preceding-panel identity chaining
+  acceptance_notes:
+    - "Generate and accept exactly 20 unique text-free pages."
+    - "The table has exactly four square wooden legs and exactly four muted-cobalt adjustable foot cups, one per leg."
+    - "Each foot cup has one cream rubber contact disk and one short aged-brass threaded collar; no extra feet, wheels, labels, or markings."
+    - "No accepted page may be used as the next page's identity or scene baseline."
+pages:
+  - panel: 1
+    beat: "윤서가 돌마당에 작업대를 편다"
+    caption: "윤서는 제주 돌마당에 접이식 작업대를 펼쳤다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. In a lived-in Jeju archive courtyard with uneven black basalt paving, elementary-school-age Korean girl Kang Yunseo, child proportions, short straight jaw-length black bob, muted sea-blue hooded rain jacket, cream sweatshirt, charcoal pants and dark rubber boots, unfolds a plain rectangular wooden worktable with exactly four square wooden legs. No text, logo, watermark, bubble, photorealism, or panel grid."
+  - panel: 2
+    beat: "실제 하중을 버틸 분류대 목표"
+    caption: "무거운 공구와 기록을 올려도 흔들리지 않게 하고 싶었다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. Yunseo points from a heavy closed dark tool box and two plain cream archive boxes toward the empty four-legged wooden worktable on uneven basalt, showing her practical goal. No writing, labels, logos, bubbles, photorealism, or montage."
+  - panel: 3
+    beat: "도윤이 네 발을 같은 길이로 맞춘다"
+    caption: "도윤은 네 푸른 조절 발을 모두 같은 길이로 맞췄다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. Slim Korean man Han Doyun age 26, slightly long wavy black hair, gray hoodie under a dark long coat, sets exactly four muted-cobalt adjustable foot cups to equal length, one beneath each of the table's four square wooden legs; each cup has one cream rubber contact disk and one short aged-brass threaded collar. No extra feet, wheels, text, logo, or photorealism."
+  - panel: 4
+    beat: "실제 공구함에 오른쪽 앞발이 뜬다"
+    caption: "실제 공구함을 올리자 오른쪽 앞발이 바닥에서 들렸다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. A heavy closed tool box sits at the rear-left of the wooden table; the front-right cobalt foot cup is visibly lifted a finger-width above uneven basalt while the tabletop twists. Yunseo crouches to inspect. Exactly four legs and four foot cups. No text, logo, bubble, photorealism, or split panel."
+  - panel: 5
+    beat: "금속 뚜껑이 기울기를 보인다"
+    caption: "둥근 금속 뚜껑이 기운 상판을 따라 굴러갔다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. A plain round metal jar lid rolls toward the front-right edge of the visibly tilted tabletop while Yunseo reaches to stop it; the heavy tool box remains rear-left. No arrows, writing, logo, watermark, bubbles, or photorealism."
+  - panel: 6
+    beat: "순덕이 같은 무게의 시험 상자를 권한다"
+    caption: "순덕은 같은 무게의 시험 상자부터 올리라고 했다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. Elderly Jeju Korean woman Soondeok with short gray-white hair, wind-weathered face and sea-colored practical outerwear presents a plain closed cream test box and points between it and the heavy tool box. Yunseo and Doyun listen beside the table. No labels, text, logo, bubbles, photorealism, or montage."
+  - panel: 7
+    beat: "시험 상자 무게를 맞춘다"
+    caption: "윤서는 저울로 시험 상자의 무게를 실제 공구함에 맞췄다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. Child Yunseo uses a simple balance scale with the closed tool box on one side and the plain closed cream test box on the other, adding unmarked metal weights until both sides are level. No numbers, lettering, logo, watermark, bubbles, or photorealism."
+  - panel: 8
+    beat: "네 조절 발의 구조를 확인한다"
+    caption: "네 발에는 고무면과 황동 나사목이 하나씩 달려 있었다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. Clear low-angle evidence view under the table: exactly four square wooden legs, each ending in one muted-cobalt round foot cup with one cream rubber contact disk and one short aged-brass threaded collar. Yunseo's small hand checks one collar. No extra feet, wheels, text, logos, or photorealism."
+  - panel: 9
+    beat: "오른쪽 앞발 밑으로 종이가 들어간다"
+    caption: "시험 상자를 올리자 오른쪽 앞발 밑으로 종이가 들어갔다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. The matched-weight cream test box sits rear-left on the table; Yunseo slides a thin blank cream paper strip freely beneath the lifted front-right cream rubber foot disk. Exactly four table legs and foot cups. No writing, logo, watermark, bubbles, or photorealism."
+  - panel: 10
+    beat: "한 발만 돌리는 손을 멈춘다"
+    caption: "윤서는 한 발만 길게 돌리려는 도윤의 손을 멈췄다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. Doyun reaches to lengthen only the front-right brass threaded foot collar, but child Yunseo raises a calm stop hand and points diagonally toward the rear-left foot as well. No text, logo, bubbles, photorealism, or split panel."
+  - panel: 11
+    beat: "대각선 두 발을 함께 조정한다"
+    caption: "들린 발과 맞은편 발을 조금씩 함께 조정했다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. Yunseo adjusts the front-right cobalt foot cup slightly downward while Doyun, following her direction, adjusts the diagonally opposite rear-left brass collar slightly upward; the other two feet remain visible. Exactly four feet. No arrows, text, logo, bubbles, or photorealism."
+  - panel: 12
+    beat: "왼쪽 앞 고무면이 미끄러진다"
+    caption: "흔들림은 줄었지만 왼쪽 앞 고무면이 미끄러졌다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. Yunseo presses one tabletop corner; the table nearly stays level but the front-left cobalt foot cup makes a small visible sideways skid on basalt, causing her to look underneath. No sound-effect text, logo, watermark, bubbles, or photorealism."
+  - panel: 13
+    beat: "고무면의 현무암 조각을 찾는다"
+    caption: "작업대를 들자 고무면에 작은 현무암 조각이 끼어 있었다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. With the unloaded table safely tilted, Yunseo points to one tiny black basalt chip embedded in the cream rubber disk of the front-left cobalt foot cup; all four table feet remain identifiable. No writing, logo, watermark, bubbles, photorealism, or montage."
+  - panel: 14
+    beat: "네 접촉면과 바닥을 닦는다"
+    caption: "윤서는 네 고무면과 그 아래 돌바닥을 모두 닦았다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. Child Yunseo wipes all four cream rubber foot disks with a plain cloth while Doyun brushes the four matching basalt contact spots clean; exactly four cobalt foot cups are visible around the unloaded table. No text, logo, bubbles, panel grid, or photorealism."
+  - panel: 15
+    beat: "네 발 모두 종이 시험을 통과한다"
+    caption: "다시 넣어 본 종이는 네 발 어느 쪽으로도 들어가지 않았다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. The matched-weight test box is back in place; Yunseo tries the same blank paper strip at each of the four fully seated cream rubber foot disks and finds no gap. Show exactly four grounded feet. No writing, logo, watermark, bubbles, or photorealism."
+  - panel: 16
+    beat: "금속 뚜껑이 중앙에 머문다"
+    caption: "네 모서리를 눌러도 금속 뚜껑은 중앙에 머물렀다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. Yunseo presses the four tabletop corners in turn while a plain round metal lid remains still at the exact center beside the matched-weight test box; the table is visibly level. No arrows, writing, logo, bubbles, montage, or photorealism."
+  - panel: 17
+    beat: "확인한 높이를 고정한다"
+    caption: "윤서는 확인한 높이에서 네 황동 나사목을 고정했다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. After removing the test box, child Yunseo tightens each of the exactly four short aged-brass collars at its tested height, with four muted-cobalt foot cups firmly seated on clean basalt. No numbers, text, logo, watermark, bubbles, or photorealism."
+  - panel: 18
+    beat: "실제 공구함과 기록 상자를 올린다"
+    caption: "둘은 실제 공구함과 기록 상자를 같은 자리에 올렸다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. Doyun and child Yunseo together place the real closed heavy tool box rear-left and two plain cream archive boxes on the now-level wooden table, matching the tested load positions. Exactly four grounded legs and foot cups. No labels, text, logo, bubbles, or photorealism."
+  - panel: 19
+    beat: "실제 분류 작업이 안정적으로 이어진다"
+    caption: "분류 작업이 이어져도 작업대는 흔들리지 않았다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. Yunseo sorts plain unmarked folders on the stable outdoor table while Soondeok hands her another bundle and Doyun works beside the closed tool box; all four feet stay planted on uneven basalt. No readable paper, text, logo, bubbles, or photorealism."
+  - panel: 20
+    beat: "네 온전한 접촉 자국으로 끝난다"
+    caption: "네 발의 둥근 자국은 모두 온전했고, 작업대는 실제 무게를 조용히 받았다."
+    prompt: "Restrained Korean webtoon illustration, soft ink linework, simplified visible contours, calm flat painterly color blocks, light cel-shaded faces and hands, gentle paper finish, quiet Seoul/Jeju composition, repeatable drawn character design, no reader-facing text. Quiet final low view after the boxes are removed: the table is slightly lifted just enough to reveal exactly four complete round dust contact prints on the basalt, one beneath each clean cream rubber disk of the four cobalt foot cups. Yunseo inspects the evidence. No writing, logo, watermark, bubbles, montage, or photorealism."
