@@ -2,6 +2,35 @@ version: 1
 factory_type: comic
 comic_id: wind-returning-place
 elements:
+  - id: prop.adjustable-table-foot-cups.001
+    name: 돌바닥을 읽는 푸른 조절 발
+    category: prop
+    scope: episode
+    status: active
+    introduced_in: ep-061
+    fidelity: structural
+    current_version: 1
+    versions:
+      - version: 1
+        active_from: ep-061
+        active_until: ep-061
+        supersedes: null
+        immutable_features:
+          - one plain rectangular folding wooden worktable with exactly four square wooden legs
+          - exactly four separate muted-cobalt round adjustable foot cups, one attached beneath each leg
+          - one plain cream rubber contact disk beneath each foot cup
+          - one short aged-brass threaded adjustment collar above each foot cup
+          - no wheels, extra feet, labels, letters, numbers, logos, watermarks, captions, or decorative writing
+        mutable_features:
+          - individual foot height within a short practical adjustment range
+          - loaded or unloaded table on an uneven Jeju basalt courtyard
+          - matched-weight cream test box, real dark tool box, plain archive boxes, and nearby hands
+        reference_asset_ids:
+          - prop-adjustable-table-foot-cups-001-v1-text-lock
+        generation_policy:
+          canonical_source_only: true
+          previous_panel_as_reference: false
+          exact_method: text_locked
   - id: prop.repositionable-cork-support-pads.001
     name: 무게를 나누는 푸른 타원 받침
     category: prop
