@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "ep-067",
+  "number": 67,
+  "title": "67화: 인도가 금융 AI에 멈춤 장치를 권했다",
+  "shortTitle": "인도가 금융 AI에 멈춤 장치를 권했다",
+  "lead": "인도 중앙은행이 금융권 AI에 권한 제한, 사람 승인, 독립적인 중단 장치를 두도록 권하는 원칙 기반 지침을 12월 10일 발표했다.",
+  "closingLine": "자율 AI의 권한과 중단 방법을 미리 정하라는 지침이지만, 현재는 자율적이고 비규정적인 참고 기준이다.",
+  "news": {
+    "headline": "인도 중앙은행, 금융권 AI에 사람 승인과 중단 장치 권고",
+    "eventDate": "2026-12-10",
+    "researchDate": "2026-12-12",
+    "summary": "인도 중앙은행은 금융 상품·서비스에 쓰이는 AI의 책임 있는 도입 지침을 발표했습니다. 지침은 AI 에이전트가 접근할 데이터·시스템·도구와 자율 행동 범위를 제한하고, 영향이 큰 행동에는 사람 승인을 두며, 시스템 밖에서 개입·중단할 수단을 마련하라고 권합니다. 다만 현재 지침은 자율적이고 비규정적인 참고 기준입니다.",
+    "selectionNote": "2026년 12월 12일 10:08 KST에 최근 48시간의 AI 발표와 보도를 다시 검색하고, 12월 10일 RBI 공식 발표·원문 지침과 Reuters의 독립 보도를 웹과 실제 Chromium에서 모두 열어 확인했습니다. 기존 회차에 없는 금융 AI 운영 통제 지침이며, 일반 독자가 이해할 수 있는 권한 제한·사람 승인·중단 장치와 비의무적 성격을 함께 설명할 수 있어 선정했습니다."
+  },
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "공식 발표",
+      "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+      "publisher": "Reserve Bank of India",
+      "publishedAt": "2026-12-10",
+      "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
+      "note": "금융 AI의 전략·생애주기·고객 보호·보안·독립 감독을 다루는 원칙 기반 지침의 발표와 적용 범위를 설명합니다."
+    },
+    {
+      "kind": "primary",
+      "label": "공식 지침",
+      "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+      "publisher": "Reserve Bank of India",
+      "publishedAt": "2026-12-10",
+      "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0",
+      "note": "금융권 AI 운영에 적용할 원문 지침과 공식 문서 안내 페이지입니다."
+    },
+    {
+      "kind": "confirmation",
+      "label": "독립 보도",
+      "title": "Indian central bank issues guidelines on financial sector AI adoption",
+      "publisher": "Reuters via MarketScreener",
+      "publishedAt": "2026-12-10",
+      "url": "https://in.marketscreener.com/news/indian-central-bank-issues-guidelines-on-financial-sector-ai-adoption-ce7850dbd18dfe20",
+      "note": "AI 에이전트의 권한 제한, 중요한 행동의 사람 승인, 독립적인 개입·중단 장치 권고를 확인합니다."
+    }
+  ],
+  "publishedAt": "2026-12-12T01:09:17.263Z",
+  "status": "published",
+  "pageCount": 1,
+  "presentation": {
+    "mode": "baked-lettered"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "file": "page-01.webp",
+      "width": 1024,
+      "height": 1536,
+      "caption": "누리: 금융 AI가 혼자 중요한 일을 해도 되나요? 픽: 권한을 좁히고 중요한 행동은 사람 승인을 두라 했어요. 누리: 문제가 생기면 바로 멈출 수도 있나요? 픽: 중단 장치도 권했지만, 아직 자율 지침이에요.",
+      "alt": "67화: 인도가 금융 AI에 멈춤 장치를 권했다 1페이지. 누리: 금융 AI가 혼자 중요한 일을 해도 되나요? 픽: 권한을 좁히고 중요한 행동은 사람 승인을 두라 했어요. 누리: 문제가 생기면 바로 멈출 수도 있나요? 픽: 중단 장치도 권했지만, 아직 자율 지침이에요."
+    }
+  ],
+  "provenance": {
+    "story": {
+      "stage": "기획·대본",
+      "model": null,
+      "status": "not-recorded"
+    },
+    "image": {
+      "stage": "이미지 생성",
+      "model": "OpenAI Image Generation",
+      "tool": "built-in image_gen",
+      "version": null,
+      "status": "known-provider"
+    },
+    "lettering": {
+      "stage": "이미지 생성 내 레터링",
+      "model": "OpenAI Image Generation",
+      "tool": "built-in image_gen",
+      "status": "known-provider"
+    }
+  }
+}
