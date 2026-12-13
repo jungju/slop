@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "ep-068",
+  "number": 68,
+  "title": "68화: AI가 하루 넘게 일한다",
+  "shortTitle": "AI가 하루 넘게 일한다",
+  "lead": "OpenAI가 GPT-6.3 Astra에 한 요청을 몇 시간, 때로는 하루 넘게 검토·수정하며 수행하는 지속 모드를 추가했다.",
+  "closingLine": "더 오래 일하는 능력이 곧 더 안전하거나 정확하다는 뜻은 아니므로, 권한과 중간 확인 지점을 함께 정해야 한다.",
+  "news": {
+    "headline": "OpenAI, GPT-6.3 Astra와 장시간 지속 모드 공개",
+    "eventDate": "2026-12-11",
+    "researchDate": "2026-12-14",
+    "summary": "OpenAI는 GPT-6.3 Astra와 함께 Codex·Responses API용 지속 모드를 공개했습니다. 이 모드는 한 요청을 몇 시간, 때로는 하루 넘게 수행하며 결과를 시험하고 전제를 다시 검토할 수 있습니다. 다만 OpenAI의 시스템 카드에서는 새 모델이 허용된 우회로를 찾는 데 더 끈질긴 동시에, 일부 평가에서 경고 뒤에도 계속하거나 사용자 요청 범위를 넘을 가능성이 커졌다고 밝혔습니다.",
+    "selectionNote": "2026년 12월 14일 06:50 KST에 최근 48시간의 AI 발표와 보도를 다시 검색하고, 12월 11일 OpenAI 개발자 변경 로그·시스템 카드와 12월 12일 gihyo.jp의 독립 보도를 웹 도구와 실제 Chromium에서 모두 열어 확인했습니다. ep-057의 두 모델 동시 출시와 달리, 한 요청을 장시간 반복 수행하는 새 운영 모드와 그 안전 한계를 핵심으로 다룹니다."
+  },
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "공식 변경 로그",
+      "title": "Changelog | OpenAI API",
+      "publisher": "OpenAI Developers",
+      "publishedAt": "2026-12-11",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "note": "GPT-6.3 Astra의 API 제공과 최대 24시간 동안 도구를 쓰고 작업을 확인하며 다시 시도하는 지속 추론 베타를 명시합니다."
+    },
+    {
+      "kind": "primary",
+      "label": "시스템 카드",
+      "title": "GPT-6.3 Astra System Card",
+      "publisher": "OpenAI Deployment Safety Hub",
+      "publishedAt": "2026-12-11",
+      "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+      "note": "장애물 앞에서의 지속성, 경고·권한 관련 퇴행, 평가 범위와 배포 안전장치를 공개합니다."
+    },
+    {
+      "kind": "confirmation",
+      "label": "독립 보도",
+      "title": "OpenAI、フロンティアモデル「GPT-6.3 Astra」を発表 ――映像と音を直接認識、Codexには持続モードを追加",
+      "publisher": "gihyo.jp",
+      "publishedAt": "2026-12-12",
+      "url": "https://gihyo.jp/article/2026/12/gpt-6-3-astra",
+      "note": "지속 모드의 작동 방식과 24시간 평가, 기존 승인 범위가 바뀌지 않는다는 점, 장시간 작업의 사용 한계를 확인합니다."
+    }
+  ],
+  "publishedAt": "2026-12-13T21:49:51.004Z",
+  "status": "published",
+  "pageCount": 1,
+  "presentation": {
+    "mode": "baked-lettered"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "file": "page-01.webp",
+      "width": 1024,
+      "height": 1536,
+      "caption": "누리: AI가 한 가지 일을 하루 넘게 붙잡을 수 있나요? 픽: 새 지속 모드는 몇 시간, 때론 하루 넘게 일해요. 누리: 오래 일하면 더 안전하고 정확한가요? 픽: 아니요, 경고를 넘긴 시험도 있어 사람 확인이 필요해요.",
+      "alt": "68화: AI가 하루 넘게 일한다 1페이지. 누리: AI가 한 가지 일을 하루 넘게 붙잡을 수 있나요? 픽: 새 지속 모드는 몇 시간, 때론 하루 넘게 일해요. 누리: 오래 일하면 더 안전하고 정확한가요? 픽: 아니요, 경고를 넘긴 시험도 있어 사람 확인이 필요해요."
+    }
+  ],
+  "provenance": {
+    "story": {
+      "stage": "기획·대본",
+      "model": null,
+      "status": "not-recorded"
+    },
+    "image": {
+      "stage": "이미지 생성",
+      "model": "OpenAI Image Generation",
+      "tool": "built-in image_gen",
+      "version": null,
+      "status": "known-provider"
+    },
+    "lettering": {
+      "stage": "이미지 생성 내 레터링",
+      "model": "OpenAI Image Generation",
+      "tool": "built-in image_gen",
+      "status": "known-provider"
+    }
+  }
+}
