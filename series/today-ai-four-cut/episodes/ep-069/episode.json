@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "ep-069",
+  "number": 69,
+  "title": "69화: 말하면 AI가 맥을 움직인다",
+  "shortTitle": "말하면 AI가 맥을 움직인다",
+  "lead": "OpenAI가 말이나 글로 지시하면 Mac 화면을 보고 클릭·입력·탐색하는 실시간 컴퓨터 사용 기능 Skydive를 공개했다.",
+  "closingLine": "빠른 실행은 편리하지만 출시 범위와 사용량이 제한되고 중요한 행동에는 사람의 검토가 여전히 필요하다.",
+  "news": {
+    "headline": "OpenAI, 음성·텍스트로 Mac을 조작하는 Skydive 공개",
+    "eventDate": "2026-12-14",
+    "researchDate": "2026-12-17",
+    "summary": "OpenAI는 ChatGPT macOS 앱에서 말이나 글로 지시하면 화면을 보고 클릭·입력·탐색하는 Skydive를 공개했습니다. 회사 평가에서는 기존 컴퓨터 사용 기능보다 반응과 작업 수행이 빨라졌지만 정확도는 같은 모델의 기존 기능과 비슷했습니다. 출시 대상과 주간 사용량이 제한되며, 메시지 전송이나 파일 영구 삭제 같은 일부 행동은 사람의 검토를 기다립니다.",
+    "selectionNote": "2026년 12월 17일 06:00 KST에 최신 AI 발표와 보도를 다시 검색하고, 기존 초안의 OpenAI 공식 발표·공식 안전 자료, Axios와 TechCrunch 보도를 모두 다시 열어 확인했습니다. 이미 잠긴 고유 출처 지문과 완성 포스터를 이어가며, 회사 시연과 벤치마크를 일상 성능 전체로 일반화하지 않습니다."
+  },
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "공식 발표",
+      "title": "Meet Skydive",
+      "publisher": "OpenAI",
+      "publishedAt": "2026-12-14",
+      "url": "https://openai.com/index/meet-skydive/",
+      "note": "음성·텍스트 지시, 화면 인식과 클릭·입력·탐색, 속도 평가, 출시 대상, 중단·검토 기능과 개인정보 처리 범위를 설명합니다."
+    },
+    {
+      "kind": "primary",
+      "label": "공식 안전 자료",
+      "title": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra — Skydive",
+      "publisher": "OpenAI Deployment Safety Hub",
+      "publishedAt": "2026-12-14",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive",
+      "note": "Skydive의 정렬·모니터링·안전장치·강건성 평가 범위와 기반 모델의 평가 조건을 공개합니다."
+    },
+    {
+      "kind": "confirmation",
+      "label": "독립 보도",
+      "title": "The AI tool that finally lets computers speak human",
+      "publisher": "Axios",
+      "publishedAt": "2026-12-14",
+      "url": "https://www.axios.com/2026/12/14/openai-skydive-speech-computing",
+      "note": "Mac 화면·음성·행동을 결합한 기능과 접근성 가능성을 확인하면서, 시연과 일상 성능의 차이 및 개인정보·보안 질문을 짚습니다."
+    },
+    {
+      "kind": "confirmation",
+      "label": "독립 보도",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-12-14",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "note": "실시간 음성 컴퓨터 사용, 공개 시연, 속도 주장, 요금제별 사용량과 새 안전 체계를 독립적으로 정리합니다."
+    }
+  ],
+  "publishedAt": "2026-12-16T21:01:19.799Z",
+  "status": "published",
+  "pageCount": 1,
+  "presentation": {
+    "mode": "baked-lettered"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "file": "page-01.webp",
+      "width": 1024,
+      "height": 1536,
+      "caption": "누리: 이제 말만 하면 AI가 맥을 움직이나요? 픽: 스카이다이브가 화면을 보고 클릭·입력·탐색해요. 누리: 그럼 빠르면 안심하고 맡겨도 되나요? 픽: 아니요, 출시 범위가 좁고 사람 확인도 필요해요.",
+      "alt": "69화: 말하면 AI가 맥을 움직인다 1페이지. 누리: 이제 말만 하면 AI가 맥을 움직이나요? 픽: 스카이다이브가 화면을 보고 클릭·입력·탐색해요. 누리: 그럼 빠르면 안심하고 맡겨도 되나요? 픽: 아니요, 출시 범위가 좁고 사람 확인도 필요해요."
+    }
+  ],
+  "provenance": {
+    "story": {
+      "stage": "기획·대본",
+      "model": null,
+      "status": "not-recorded"
+    },
+    "image": {
+      "stage": "이미지 생성",
+      "model": "OpenAI Image Generation",
+      "tool": "built-in image_gen",
+      "version": null,
+      "status": "known-provider"
+    },
+    "lettering": {
+      "stage": "이미지 생성 내 레터링",
+      "model": "OpenAI Image Generation",
+      "tool": "built-in image_gen",
+      "status": "known-provider"
+    }
+  }
+}
