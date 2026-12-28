@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "ep-070",
+  "number": 70,
+  "title": "70화: AI가 수학 난제 증명을 공개했다",
+  "shortTitle": "AI가 수학 난제 증명을 공개했다",
+  "lead": "오픈AI가 버치와 스위너턴다이어 추측의 강한 형태에 대한 증명 논문과 형식 검증 자료를 공개했습니다.",
+  "closingLine": "증명 공개 뒤에는 독립 검증이 필요해요.",
+  "publishedAt": "2026-12-28T22:11:26.290Z",
+  "status": "published",
+  "pageCount": 1,
+  "presentation": {
+    "mode": "baked-lettered"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "file": "page-01.webp",
+      "width": 1024,
+      "height": 1536,
+      "caption": "누리: AI가 오랜 수학 난제에 도전했나요? 픽: 네, 오픈AI가 새 증명 논문을 공개했어요. 누리: 그럼 이제 해결된 문제인가요? 픽: 아직 수학계의 검증이 필요해요.",
+      "alt": "70화: AI가 수학 난제 증명을 공개했다 1페이지. 누리: AI가 오랜 수학 난제에 도전했나요? 픽: 네, 오픈AI가 새 증명 논문을 공개했어요. 누리: 그럼 이제 해결된 문제인가요? 픽: 아직 수학계의 검증이 필요해요."
+    }
+  ],
+  "provenance": {
+    "story": {
+      "stage": "기획·대본",
+      "model": null,
+      "status": "not-recorded"
+    },
+    "image": {
+      "stage": "이미지 생성",
+      "model": "OpenAI Image Generation",
+      "tool": "built-in image_gen",
+      "version": null,
+      "status": "known-provider"
+    },
+    "lettering": {
+      "stage": "이미지 생성 내 레터링",
+      "model": "OpenAI Image Generation",
+      "tool": "built-in image_gen",
+      "status": "known-provider"
+    }
+  },
+  "news": {
+    "headline": "오픈AI, 버치와 스위너턴다이어 추측 증명 주장 논문 8편 공개",
+    "eventDate": "2026-12-27",
+    "researchDate": "2026-12-29",
+    "summary": "오픈AI는 12월 27일 공개 저장소에 12월 25일 작성된 논문 8편과 Lean 형식화 자료를 추가했습니다. 강한 형태의 버치와 스위너턴다이어 추측을 증명했다고 주장하며, 독립적인 형식 검증과 수학계 검토가 중요합니다.",
+    "selectionNote": "최근 공개된 연구 사례로, 증명 주장과 최종 인정의 차이를 설명합니다."
+  },
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "공식 논문 공개",
+      "title": "Add December 25 mathematics manuscripts and Lean formalizations",
+      "publisher": "OpenAI",
+      "publishedAt": "2026-12-27",
+      "url": "https://github.com/openai/math/pull/11",
+      "note": "강한 버치와 스위너턴다이어 추측의 증명을 주장하는 논문 8편과 Lean 형식화를 공개했습니다."
+    },
+    {
+      "kind": "confirmation",
+      "label": "독립 검증 기록",
+      "title": "OpenAI's proof of the strong Birch and Swinnerton-Dyer conjecture",
+      "publisher": "University of Waterloo / Michael Rubinstein",
+      "publishedAt": "2026-12-27",
+      "url": "https://www.math.uwaterloo.ca/~mrubinst/openai_bsd/",
+      "note": "공개된 형식 증명의 컴파일과 여러 독립 검사 도구의 검증 기록을 제공합니다."
+    },
+    {
+      "kind": "confirmation",
+      "label": "독립 보도",
+      "title": "OpenAI says its AI proved the stronger Birch and Swinnerton-Dyer conjecture, verification pending",
+      "publisher": "Crypto Briefing",
+      "publishedAt": "2026-12-27",
+      "url": "https://cryptobriefing.com/openai-ai-birch-swinnerton-dyer-stronger-proof/",
+      "note": "새 논문과 형식화 공개 및 독립 수학 검토의 필요를 설명합니다."
+    }
+  ]
+}
