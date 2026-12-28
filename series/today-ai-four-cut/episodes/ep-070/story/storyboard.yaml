@@ -1,0 +1,40 @@
+version: 2
+episode: ep-070
+reader_page: 1
+layout: single_image_2x2
+generation_mode: one_complete_lettered_poster
+reference: ".codex/skills/today-ai-four-cut-series/assets/reference-layout.png"
+exact_copy:
+  kicker: "AI 뉴스 네 컷"
+  title: "AI가 수학 난제 증명을 공개했다"
+  footer: "증명 공개 뒤에는 독립 검증이 필요해요."
+  panels:
+    - { number: "1", speaker: "누리", text: "AI가 오랜 수학 난제에 도전했나요?" }
+    - { number: "2", speaker: "픽", text: "네, 오픈AI가 새 증명 논문을 공개했어요." }
+    - { number: "3", speaker: "누리", text: "그럼 이제 해결된 문제인가요?" }
+    - { number: "4", speaker: "픽", text: "아직 수학계의 검증이 필요해요." }
+panels:
+  - panel: 1
+    role: hook
+    visual_action: "누리가 오래된 난제의 닫힌 서랍을 본다."
+    source_claims: [C1]
+    tail_target: character.nuri.001
+  - panel: 2
+    role: fact
+    visual_action: "픽이 새 논문 묶음과 형식 증명 검사 도구를 보여 준다."
+    source_claims: [C2, C3]
+    tail_target: character.pik.001
+  - panel: 3
+    role: meaning
+    visual_action: "누리가 미완료 검증 절차를 가리킨다."
+    source_claims: [C4]
+    tail_target: character.nuri.001
+  - panel: 4
+    role: takeaway
+    visual_action: "픽이 돋보기와 논문을 가리킨다."
+    source_claims: [C4, C5]
+    tail_target: character.pik.001
+generation_requirements:
+  - "One complete portrait poster, exact Korean copy, four panels and four speech balloons with visible tails."
+  - "No extra readable text, logos, watermark or local lettering."
+  - "Do not imply confirmed solution or prize."
